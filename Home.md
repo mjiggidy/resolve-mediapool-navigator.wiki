@@ -25,32 +25,48 @@ At launch, the Media Pool path input is set to the current folder in the active 
 
 ## Bookmarks List
 
-Favorite paths can be saved as bookmarks, which appear in a list under the media pool path input.  By default, the bookmarks list stays hidden until the first bookmark is added, or by `Alt/Option + Click`ing on the Bookmarks button (★).
+Favorite paths can be saved as bookmarks, which appear in a list under the media pool path input.
 
-![Bookmarks begin hidden](https://github.com/mjiggidy/resolve-mediapool-navigator/blob/main/docs/collapsed.png)
+### Hiding Or Showing The Bookmarks List
+
+On first run, the bookmarks list stays hidden until you perform one of the following actions:
+
+* [Add a new bookmark](#adding-bookmarks)
+* Hold `Option` (Mac) or `Alt` (Windows) while clicking the Save To Bookmarks (★) button, which can be used to toggle visibility at any time
 
 ### Adding Bookmarks
 
 1. Enter the path in the media pool path input
-2. Click the (★) button to save as a bookmark
+2. Click the Save To Bookmarks (★) button to save as a bookmark
    - If the bookmark does not already exist, it will be added to the top of the bookmarks list
    - If the bookmark already exists, it will be selected in the list
-
-### Removing Bookmarks
-
-1. Select the bookmark from the bookmarks list
-2. Press the `Delete` or `Backspace` key on your keyboard
 
 ### Selecting A Bookmark
 
 * Single-click a bookmark to set the media pool path input to the bookmarked path
 * Double-click a bookmark to open the bookmarked location in the currently active Media Pool window
 
+### Finding Bookmarks
+
+1. Click the Find Bookmarks button (🔍) to the left of the list to toggle a text box input, which appears to the right of the button, over the bookmarks list
+2. As you type a string into the text box, the bookmarks list will show only paths containing that string
+   -  Filtering is case-insensitive
+
 ### Rearranging Bookmarks
 
 1. Select a bookmark you wish to move up or down in the bookmarks list
-2. Press `Shift + Up Arrow` or `Shift + Down Arrow` on your keyboard to move the bookmark up or down, respectively
+2. Click the Up (⬆) or Down (⬇) buttons to the left of the list to move the bookmark up or down, respectively
 
-### Hiding Or Showing The Bookmarks List
+### Sorting Bookmarks
 
-1. Hold `Option` (Mac) or `Alt` (Windows) while clicking the (★) button
+* Click the Sort Alphabetically button (𝐀-𝐙) to the left of the list to sort bookmarks alphabetically
+* `Alt/Option + Click` the same button (𝐀-𝐙) to reverse the current list order
+* Reverse-alphabetical order can be achieved by first sorting alphabetically, then reversing the sort order
+
+### Deleting Bookmarks
+
+1. Select a bookmark you wish to delete from the list
+2. Click then Delete Selected Bookmark (✖) button to the left of the list to delete the bookmark
+
+>[!NOTE]
+>Functionality for rearranging, sorting, or deleting bookmarks is disabled while bookmarks are being filtered by Find Bookmarks.
