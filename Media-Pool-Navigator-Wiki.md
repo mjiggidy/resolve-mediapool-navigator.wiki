@@ -1,4 +1,4 @@
-Media Pool Navigator is a Workflow Integration plugin for Davinci Resolve Studio 21.2+.  It provides an alternative way to quickly access Media Pool folders, by typing the Media Pool path directly to a folder, assisted by autocomplete suggestions.
+Media Pool Navigator is a Workflow Integration plugin for Davinci Resolve Studio 21.2+.  It provides an alternative way to quickly access a Media Pool folder by typing its full Media Pool path, assisted by autocomplete suggestions.
 
 Paths to frequently-accessed folders can be saved as bookmarks for even faster access.
 
@@ -67,4 +67,4 @@ On first run, the bookmarks list stays hidden until you perform one of the follo
 2. Click then Delete Selected Bookmark (✖) button to the left of the list to delete the bookmark
 
 >[!NOTE]
->Functionality for rearranging, sorting, or deleting bookmarks is disabled while bookmarks are being filtered by Find Bookmarks.
+>Functionality for [rearranging](#rearranging-bookmarks), [sorting](#sorting-bookmarks), or [deleting bookmarks](#deleting-bookmarks) is disabled while bookmarks are being filtered by [Find Bookmarks](#finding-bookmarks).
