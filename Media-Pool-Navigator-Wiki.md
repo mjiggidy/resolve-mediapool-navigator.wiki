@@ -1,5 +1,3 @@
-# Welcome to the resolve-mediapool-navigator wiki!
-
 Media Pool Navigator is a Workflow Integration plugin for Davinci Resolve Studio 21.2+.  It provides an alternative way to quickly access Media Pool folders, by typing the Media Pool path directly to a folder, assisted by autocomplete suggestions.
 
 Paths to frequently-accessed folders can be saved as bookmarks for even faster access.
