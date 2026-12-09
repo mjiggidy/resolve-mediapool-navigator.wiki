@@ -12,7 +12,7 @@ Blackmagic restricts scripty-type things to its paid studio versions of Resolve.
 
 ### Why no Linux version? Do you hate freedom?
 
-Blackmagic restricts Workflow Integration plugins to Windows and macOS.  If this stipulation is every lifted, I imagine Media Pool Navigator will work just fine on Linux.
+Blackmagic restricts Workflow Integration plugins to Windows and macOS.  If this stipulation is ever lifted, I imagine Media Pool Navigator will work just fine on Linux.
 
 ### Did you use AI for any of this?
 
