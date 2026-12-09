@@ -1,4 +1,4 @@
-This guide provides information for installing and maintaining Media Pool Navigator.
+This guide provides information for installing and maintaining your brand new Media Pool Navigator.
 
 # Installation
 
